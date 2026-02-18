@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omamay-store - Produk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>Omamay-Store</h2>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html" class="active">Produk</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Daftar Produk -->
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">Produk Kami</h2>
+            <div class="product-grid">
+                <!-- Produk 1 -->
+                <div class="product-card">
+                    <center><img src="router~2.jpg" alt="Router Wifi"></center>
+                    <h3>Router WiFi Dual Band</h3>
+                    <p class="price">Rp 350.000</p>
+                    <button class="btn btn-primary btn-beli" data-produk="Router WiFi Dual Band" data-harga="350000">Beli</button>
+                </div>
+                <!-- Produk 2 -->
+                <div class="product-card">
+                    <center><img src="lan~2.jpg" alt="Kabel LAN"></center>
+                    <h3>Kabel LAN CAT6 10m</h3>
+                    <p class="price">Rp 45.000</p>
+                    <button class="btn btn-primary btn-beli" data-produk="Kabel LAN CAT6 10m" data-harga="45000">Beli</button>
+                </div>
+                <!-- Produk 3 -->
+                <div class="product-card">
+                    <center><img src="ap~2.jpg" alt="Access Point"></center>
+                    <h3>Access Point Outdoor</h3>
+                    <p class="price">Rp 550.000</p>
+                    <button class="btn btn-primary btn-beli" data-produk="Access Point Outdoor" data-harga="550000">Beli</button>
+                </div>
+                <!-- Produk 4 -->
+                <div class="product-card">
+                    <center><img src="switch~2.jpg" alt="Switch Hub"></center>
+                    <h3>Switch Hub 8 Port</h3>
+                    <p class="price">Rp 175.000</p>
+                    <button class="btn btn-primary btn-beli" data-produk="Switch Hub 8 Port" data-harga="175000">Beli</button>
+                </div>
+                <!-- Produk 5 -->
+                <div class="product-card">
+                    <center><img src="modem~2.jpg" alt="Modem"></center>
+                    <h3>Modem 4G LTE</h3>
+                    <p class="price">Rp 425.000</p>
+                    <button class="btn btn-primary btn-beli" data-produk="Modem 4G LTE" data-harga="425000">Beli</button>
+                </div>
+                <!-- Produk 6 -->
+                <div class="product-card">
+                    <center><img src="tang~2.jpg" alt="Crimping Tool"></center>
+                    <h3>Crimping Tool Kit</h3></center>
+                    <p class="price">Rp 120.000</p>
+                    <button class="btn btn-primary btn-beli" data-produk="Crimping Tool Kit" data-harga="120000">Beli</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Omamay-Store UMKM Digital & Jaringan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
